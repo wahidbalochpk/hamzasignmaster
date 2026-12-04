@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Hamza Sign Master</string>
+    <string name="tagline">Illuminated Signage &amp; 3D Craft Studio</string>
+    <string name="shop_location_short">Main Station Road, Mirpurkhas</string>
+    <string name="shop_location_full">Main Station Road, Near Railway Station, Mirpurkhas, Sindh, Pakistan</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_quote">Order &amp; Quote</string>
+    <string name="nav_contact">Location</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_call">Call Now</string>
+    <string name="action_directions">Get Directions</string>
+    <string name="action_request_quote">Request Quotation</string>
+    <string name="company_intro_title">Master Signage Makers in Mirpurkhas</string>
+    <string name="company_intro_body">Hamza Sign Master designs, fabricates, and installs high-impact illuminated LED sign boards, precision laser-cut 3D acrylic signage, bespoke decorative name plates, corporate office logos, and custom 3D printed brand models. Every board is built in our Main Station Road workshop for lasting brilliance day and night.</string>
+    <string name="cd_shop_logo">Hamza Sign Master official emblem logo</string>
+    <string name="cd_hero_banner">Illuminated commercial LED sign board showcase</string>
+    <string name="cd_whatsapp_button">Chat with Hamza Sign Master on WhatsApp</string>
+    <string name="cd_call_button">Call Hamza Sign Master workshop</string>
+    <string name="cd_maps_button">Open Hamza Sign Master location on Google Maps</string>
+</resources>

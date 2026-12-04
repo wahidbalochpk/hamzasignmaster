@@ -1,0 +1,6 @@
+{
+  "name": "Hamza Sign Master",
+  "description": "Official showcase, portfolio gallery, and customer quotation app for Hamza Sign Master on Main Station Road, Mirpurkhas — specializing in LED sign boards, 3D acrylic signage, decorative name plates, office logos, and 3D printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
